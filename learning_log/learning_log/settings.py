@@ -30,6 +30,12 @@ ALLOWED_HOSTS = [  "https://learning-log-hubw.onrender.com",
     "127.0.0.1",
     'learning-log-hubw.onrender.com']
 
+
+CSRF_TRUSTED_ORIGINS =[
+    'learning-log-hubw.onrender.com',
+
+]
+
 # Application definition
 
 INSTALLED_APPS = [
