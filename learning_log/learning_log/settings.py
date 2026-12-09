@@ -32,7 +32,7 @@ ALLOWED_HOSTS = [  "https://learning-log-hubw.onrender.com",
 
 
 CSRF_TRUSTED_ORIGINS =[
-    'learning-log-hubw.onrender.com',
+    "https://learning-log-hubw.onrender.com",
 
 ]
 
