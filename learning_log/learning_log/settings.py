@@ -27,7 +27,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = [  "https://learning-log-hubw.onrender.com",
     "localhost",
-    "127.0.0.1",]
+    "127.0.0.1",
+    'learning-log-hubw.onrender.com']
 
 # Application definition
 
